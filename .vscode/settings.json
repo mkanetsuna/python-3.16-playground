@@ -1,0 +1,5 @@
+{
+  "python.analysis.ignore": [
+    "examples/none_coalescing.py"
+  ]
+}
